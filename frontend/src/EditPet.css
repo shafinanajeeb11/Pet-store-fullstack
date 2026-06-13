@@ -1,0 +1,46 @@
+.edit-pet-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-pet-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.edit-pet-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-pet-form label {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.edit-pet-form input,
+.edit-pet-form textarea {
+  margin-top: 5px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.update-btn {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #2c7be5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.update-btn:hover {
+  background-color: #1a5fd0;
+}
